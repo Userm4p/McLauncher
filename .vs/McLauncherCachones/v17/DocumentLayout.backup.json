@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|c:\\users\\julia\\desktop\\code\\mclaunchercachones\\mclaunchercachones\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|solutionrelative:mclaunchercachones\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\mclaunchercachones\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|solutionrelative:mclaunchercachones\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|c:\\users\\julia\\desktop\\code\\mclaunchercachones\\mclaunchercachones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|solutionrelative:mclaunchercachones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|c:\\users\\julia\\desktop\\code\\mclaunchercachones\\mclaunchercachones\\launcherprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365A3DD5-F96F-4B41-BEBB-13D35B4F58C3}|McLauncherCachones\\McLauncherCachones.csproj|solutionrelative:mclaunchercachones\\launcherprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Form1.cs",
+              "RelativeDocumentMoniker": "McLauncherCachones\\Form1.cs",
+              "ToolTip": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Form1.cs [Design]",
+              "RelativeToolTip": "McLauncherCachones\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:48:17.988Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LauncherProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\LauncherProfiles.cs",
+              "RelativeDocumentMoniker": "McLauncherCachones\\LauncherProfiles.cs",
+              "ToolTip": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\LauncherProfiles.cs",
+              "RelativeToolTip": "McLauncherCachones\\LauncherProfiles.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIAwwC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T04:17:13.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Form1.cs",
+              "RelativeDocumentMoniker": "McLauncherCachones\\Form1.cs",
+              "ToolTip": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Form1.cs",
+              "RelativeToolTip": "McLauncherCachones\\Form1.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwJAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:37:38.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Program.cs",
+              "RelativeDocumentMoniker": "McLauncherCachones\\Program.cs",
+              "ToolTip": "C:\\Users\\julia\\Desktop\\code\\McLauncherCachones\\McLauncherCachones\\Program.cs",
+              "RelativeToolTip": "McLauncherCachones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:39:06.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
